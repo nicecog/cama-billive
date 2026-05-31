@@ -1,0 +1,44 @@
+# Secrets & credentials (never commit)
+**/firebase/*adminsdk*.json
+**/firebase/*.json
+**/google-services.json
+**/asis_google-services.json
+**/GoogleService-Info.plist
+**/*.pem
+**/*.p12
+**/*.p8
+**/AuthKey_*.p8
+**/gabia.env
+**/local-gabia.env
+**/.env
+**/.env.*
+!**/.env.example
+!**/gabia.env.example
+!**/local-gabia.env.example
+**/application-local*.yml
+**/application-local*.yaml
+
+# Build outputs
+**/node_modules/
+**/build/
+**/target/
+**/.gradle/
+**/.dart_tool/
+**/dist/
+**/.cxx/
+**/ios/Pods/
+**/.idea/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.iml
+*.log
+
+# Flutter / RN
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
